@@ -118,6 +118,8 @@ $$P_i(\text{correct}|\theta) = \frac{1}{1+\exp[-(\theta - b_i)]}$$
 
 Adds **discrimination (a)**, which controls slope steepness around difficulty point. Higher *a* → item better differentiates near its difficulty.
 
+$$P_i(\text{correct}|\theta) = \frac{1}{1+\exp[-a(\theta - b_i)]}$$
+
 ## 3.3. 3PL Model
 
 Adds **guessing (c)**, a lower bound for the curve (e.g., 0.25 in 4-option MCQs):
